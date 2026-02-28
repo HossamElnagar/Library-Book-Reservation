@@ -1,15 +1,23 @@
 {
   "name": "task-manager-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "This project is **for students only**.\r It is designed to help you **practice backend debugging**, not to build new features.",
+  "keywords": [],
+  "homepage": "https://github.com/EzzzzAldin/Library-Book-Reservation---debugging#readme",
+  "bugs": {
+    "url": "https://github.com/EzzzzAldin/Library-Book-Reservation---debugging/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EzzzzAldin/Library-Book-Reservation---debugging.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.3.1",
     "express": "^5.2.1",

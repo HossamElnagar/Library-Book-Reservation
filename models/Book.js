@@ -14,9 +14,12 @@ const bookSchema = new mongoose.Schema({
     default: true,
   },
   addedAt: {
-    type: Date,
-    default: Date.now(),
+   type: Date,
+   default: Date.now //time stamps is the best choice for this 
   },
 });
 
+
 module.exports = mongoose.model("Book", bookSchema);
+// 
+   // 
